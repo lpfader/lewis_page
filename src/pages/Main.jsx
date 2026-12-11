@@ -181,7 +181,7 @@ My Vue project</a>
 </a>
 
 <a
-  href="https://www.lewis-aspira-demo.ca/"
+  href="https://github.com/lpfader/curl_lookup"
   target="_blank"
   rel="noopener noreferrer"
   style={{
@@ -202,7 +202,7 @@ My Vue project</a>
     e.currentTarget.style.transform = "translateY(0)";
   }}
 >
-  My Wix site thrown together by AI with zero coding for fun
+  You can download my curl lookup tool from GitHub. It is a simple tool that allows you to look up the curl command for a given URL. I got a little annoyed entering the command in a terminal. It could easily be a page but I don't want to force Render into my projects. It'll tell you about the site and give you a headsup on what CMS is used.
 </a>
 
       <div
