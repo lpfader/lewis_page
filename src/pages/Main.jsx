@@ -222,7 +222,7 @@ My Vue project</a>
     e.currentTarget.style.transform = "translateY(0)";
   }}
 >
-  You can download my curl lookup tool from GitHub. It is a simple tool that allows you to look up the curl command for a given URL. I got a little annoyed entering the command in a terminal. It could easily be a page but I don't want to force Render into my projects. It'll tell you about the site and give you a headsup on what CMS is used.
+  Curl lookup tool: see what CMS a site uses
 </a>
 
       <div
