@@ -18,6 +18,26 @@ export default function Main() {
         style={{ height: "200px" }}
       />
 
+<a
+  href="https://lpfader.github.io/seo-maxxing/"
+  style={{
+    marginTop: "20px",
+    color: "#1C515A",
+    fontSize: "20px",
+    textDecoration: "none",
+    transition: "color 0.3s ease, transform 0.3s ease"
+  }}
+  onMouseOver={(e) => {
+    e.currentTarget.style.color = "#0E2A30";
+    e.currentTarget.style.transform = "translateY(-3px)";
+  }}
+  onMouseOut={(e) => {
+    e.currentTarget.style.color = "#1C515A";
+    e.currentTarget.style.transform = "translateY(0)";
+  }}
+>
+  My full guide to maximizing SEO
+</a>
       <a
         href="https://app.swaggerhub.com/apis/mcmaster-9ce/lewis-bookstore-api/1.0.0"
    style={{
